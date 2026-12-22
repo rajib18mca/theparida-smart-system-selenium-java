@@ -1,0 +1,25 @@
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="SmartTest" time="25.414" tests="22" errors="0" skipped="0" failures="0">
+  <testcase name="ss01" classname="SmartTest" time="0.176">
+    </testcase>
+  <testcase name="ss02" classname="SmartTest" time="0.588" />
+  <testcase name="ss03" classname="SmartTest" time="0.39" />
+  <testcase name="ss04" classname="SmartTest" time="0.338" />
+  <testcase name="ss05" classname="SmartTest" time="1.046" />
+  <testcase name="ss06" classname="SmartTest" time="0.297" />
+  <testcase name="ss07" classname="SmartTest" time="0.331" />
+  <testcase name="ss08" classname="SmartTest" time="0.636" />
+  <testcase name="ss09" classname="SmartTest" time="0.533" />
+  <testcase name="ss10" classname="SmartTest" time="0.482" />
+  <testcase name="ss11" classname="SmartTest" time="0.434" />
+  <testcase name="ss12" classname="SmartTest" time="0.466" />
+  <testcase name="ss13" classname="SmartTest" time="0.202" />
+  <testcase name="ss14" classname="SmartTest" time="0.157" />
+  <testcase name="ss15" classname="SmartTest" time="0.223" />
+  <testcase name="ss16" classname="SmartTest" time="0.186" />
+  <testcase name="ss17" classname="SmartTest" time="1.942" />
+  <testcase name="ss18" classname="SmartTest" time="2.017" />
+  <testcase name="ss19" classname="SmartTest" time="1.877" />
+  <testcase name="ss20" classname="SmartTest" time="2.004" />
+  <testcase name="ss21" classname="SmartTest" time="2.563" />
+  <testcase name="ss22" classname="SmartTest" time="0.266" />
+</testsuite>
